@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="id">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+        <meta name="description" content="Portal Resmi Pemerintah Desa Baosan Lor, Kecamatan Ngrayun, Kabupaten Ponorogo. Pusat informasi pelayanan masyarakat, data kependudukan, geografis, dan potensi unggulan pertanian serta UMKM desa." />
+        <meta name="keywords" content="Baosan Lor, Ngrayun, Ponorogo, Desa Baosan Lor, Profil Desa Ponorogo, Website Desa" />
+        <meta name="author" content="Pemerintah Desa Baosan Lor" />
+        <title>Website Resmi Desa Baosan Lor | Kecamatan Ngrayun, Kabupaten Ponorogo</title>
+        <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
+        <script src="https://use.fontawesome.com/releases/v6.3.0/js/all.js" crossorigin="anonymous"></script>
+        <link href="https://fonts.googleapis.com/css?family=Montserrat:400,700" rel="stylesheet" type="text/css" />
+        <link href="https://fonts.googleapis.com/css?family=Roboto+Slab:400,100,300,700" rel="stylesheet" type="text/css" />
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+        <link href="css/styles.css" rel="stylesheet" />
+        <style>
+            :root {
+                --bs-primary: #0A5C36;
+                --bs-primary-rgb: 10, 92, 54;
+            }
+            .text-primary { color: #0A5C36 !important; }
+            .btn-primary { background-color: #0A5C36; border-color: #0A5C36; }
+            .btn-primary:hover, .btn-primary:active, .btn-primary:focus { background-color: #08492B !important; border-color: #08492B !important; }
+            header.masthead {
+                background-image: linear-gradient(rgba(10, 92, 54, 0.65), rgba(26, 37, 47, 0.85)), url('assets/img/header-bg-desa.jpg');
+                background-repeat: no-repeat;
+                background-attachment: scroll;
+                background-position: center center;
+                background-size: cover;
+            }
+            .timeline-image { background-color: #0A5C36 !important; }
+            #mainNav .navbar-nav .nav-link.active, #mainNav .navbar-nav .nav-link:hover { color: #E5A93C !important; }
+        </style>
+    </head>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <body id="page-top">
+        <!-- Navigation-->
+        <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNav">
+            <div class="container">
+                <a class="navbar-brand text-uppercase fw-bold text-white tracking-wide" href="#page-top">
+                    <img src="assets/img/logo-ponorogo.png" alt="Logo" style="height: 40px; margin-right: 10px;" />Baosan Lor
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+                    Menu <i class="fas fa-bars ms-1"></i>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarResponsive">
+                    <ul class="navbar-nav text-uppercase ms-auto py-4 py-lg-0">
+                        <li class="nav-item"><a class="nav-link" href="#services">Layanan</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#statistik">Statistik</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#portfolio">Potensi Desa</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#about">Geografis & Profil</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#team">Pemerintahan</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#contact">Kontak</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+        <!-- Masthead-->
+        <header class="masthead">
+            <div class="container">
+                <div class="masthead-subheading text-uppercase" style="letter-spacing: 2px;">Website Resmi Pemerintah Desa Baosan Lor</div>
+                <div class="masthead-heading text-uppercase">Desa Baosan Lor</div>
+                <p class="text-white-50 col-lg-8 mx-auto mb-5 fs-5">Kawasan pedesaan yang asri, mandiri, dan berkembang di wilayah pegunungan Kecamatan Ngrayun. Berorientasi pada pelayanan publik yang transparan dan kemajuan ekonomi lokal.</p>
+                <a class="btn btn-primary btn-xl text-uppercase me-2 mb-2" href="#about">Jelajahi Profil</a>
+                <a class="btn btn-outline-light btn-xl text-uppercase mb-2" href="#portfolio" style="padding: 1.25rem 2.5rem; font-family: 'Montserrat', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; font-size: 1.125rem; font-weight: 700;">Lihat Potensi</a>
+            </div>
+        </header>
+        <!-- Services-->
+        <section class="page-section" id="services">
+            <div class="container">
+                <div class="text-center">
+                    <h2 class="section-heading text-uppercase">Layanan & Informasi</h2>
+                    <h3 class="section-subheading text-muted">Akses cepat informasi publik dan administrasi kependudukan Desa Baosan Lor.</h3>
+                </div>
+                <div class="row text-center">
+                    <div class="col-md-4 mb-4">
+                        <span class="fa-stack fa-4x">
+                            <i class="fas fa-circle fa-stack-2x text-primary"></i>
+                            <i class="fas fa-users fa-stack-1x fa-inverse"></i>
+                        </span>
+                        <h4 class="my-3">Informasi Warga</h4>
+                        <p class="text-muted">Pusat pengumuman resmi, berita kegiatan kemasyarakatan, agenda desa, serta transparansi tata kelola anggaran reguler desa.</p>
+                    </div>
+                    <div class="col-md-4 mb-4">
+                        <span class="fa-stack fa-4x">
+                            <i class="fas fa-circle fa-stack-2x text-primary"></i>
+                            <i class="fas fa-heart-pulse fa-stack-1x fa-inverse"></i>
+                        </span>
+                        <h4 class="my-3">Kampung KB</h4>
+                        <p class="text-muted">Integrasi program keluarga berencana, layanan kesehatan posyandu, dan pemberdayaan keluarga untuk mewujudkan SDM berkualitas.</p>
+                    </div>
+                    <div class="col-md-4 mb-4">
+                        <span class="fa-stack fa-4x">
+                            <i class="fas fa-circle fa-stack-2x text-primary"></i>
+                            <i class="fas fa-id-card fa-stack-1x fa-inverse"></i>
+                        </span>
+                        <h4 class="my-3">Sistem Pelayanan</h4>
+                        <p class="text-muted">Panduan alur pengurusan administrasi kependudukan seperti surat pengantar, kartu keluarga, dan dokumen penunjang lainnya.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="page-section bg-dark text-white py-5" id="statistik">
+            <div class="container">
+                <div class="row text-center">
+                    <div class="col-md-3 col-6 mb-4 mb-md-0">
+                        <div class="display-4 fw-bold text-warning mb-2">7.554</div>
+                        <div class="text-uppercase tracking-wider small text-white-50">Total Penduduk (Jiwa)</div>
+                    </div>
+                    <div class="col-md-3 col-6 mb-4 mb-md-0">
+                        <div class="display-4 fw-bold text-warning mb-2">25,20</div>
+                        <div class="text-uppercase tracking-wider small text-white-50">Luas Wilayah (Km²)</div>
+                    </div>
+                    <div class="col-md-3 col-6">
+                        <div class="display-4 fw-bold text-warning mb-2">62</div>
+                        <div class="text-uppercase tracking-wider small text-white-50">Jumlah RT</div>
+                    </div>
+                    <div class="col-md-3 col-6">
+                        <div class="display-4 fw-bold text-warning mb-2">16</div>
+                        <div class="text-uppercase tracking-wider small text-white-50">Jumlah RW</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Portfolio Grid-->
+        <section class="page-section bg-light" id="portfolio">
+            <div class="container">
+                <div class="text-center">
+                    <h2 class="section-heading text-uppercase">Potensi Unggulan Desa</h2>
+                    <h3 class="section-subheading text-muted">Sektor penggerak roda ekonomi, pembangunan, dan produktivitas masyarakat Baosan Lor.</h3>
+                </div>
+                <div class="row">
+                    <div class="col-lg-4 col-sm-6 mb-4">
+                        <div class="portfolio-item">
+                            <a class="portfolio-link" data-bs-toggle="modal" href="#portfolioModal1">
+                                <div class="portfolio-hover">
+                                    <div class="portfolio-hover-content"><i class="fas fa-eye fa-3x"></i></div>
+                                </div>
+                                <img class="img-fluid w-100" src="assets/img/potensi/pertanian.jpg" alt="Sektor Pertanian" />
+                            </a>
+                            <div class="portfolio-caption">
+                                <div class="portfolio-caption-heading">Sektor Pertanian</div>
+                                <div class="portfolio-caption-subheading text-muted">Padi & Tanaman Pangan</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-sm-6 mb-4">
+                        <div class="portfolio-item">
+                            <a class="portfolio-link" data-bs-toggle="modal" href="#portfolioModal2">
+                                <div class="portfolio-hover">
+                                    <div class="portfolio-hover-content"><i class="fas fa-eye fa-3x"></i></div>
+                                </div>
+                                <img class="img-fluid w-100" src="assets/img/potensi/perkebunan.jpg" alt="Perkebunan" />
+                            </a>
+                            <div class="portfolio-caption">
+                                <div class="portfolio-caption-heading">Sektor Perkebunan</div>
+                                <div class="portfolio-caption-subheading text-muted">Komoditas Pegunungan Khas Ngrayun</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-sm-6 mb-4">
+                        <div class="portfolio-item">
+                            <a class="portfolio-link" data-bs-toggle="modal" href="#portfolioModal3">
+                                <div class="portfolio-hover">
+                                    <div class="portfolio-hover-content"><i class="fas fa-eye fa-3x"></i></div>
+                                </div>
+                                <img class="img-fluid w-100" src="assets/img/potensi/umkm.jpg" alt="UMKM" />
+                            </a>
+                            <div class="portfolio-caption">
+                                <div class="portfolio-caption-heading">UMKM & Industri Rumah Tangga</div>
+                                <div class="portfolio-caption-subheading text-muted">Produk Olahan & Kerajinan Rakyat</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-sm-6 mb-4 mb-lg-0">
+                        <div class="portfolio-item">
+                            <a class="portfolio-link" data-bs-toggle="modal" href="#portfolioModal4">
+                                <div class="portfolio-hover">
+                                    <div class="portfolio-hover-content"><i class="fas fa-eye fa-3x"></i></div>
+                                </div>
+                                <img class="img-fluid w-100" src="assets/img/potensi/kegiatan.jpg" alt="Kegiatan Warga" />
+                            </a>
+                            <div class="portfolio-caption">
+                                <div class="portfolio-caption-heading">Aktivitas & Budaya Kemasyarakatan</div>
+                                <div class="portfolio-caption-subheading text-muted">Gotong Royong & Keagamaan</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-sm-6 mb-4 mb-sm-0">
+                        <div class="portfolio-item">
+                            <a class="portfolio-link" data-bs-toggle="modal" href="#portfolioModal5">
+                                <div class="portfolio-hover">
+                                    <div class="portfolio-hover-content"><i class="fas fa-eye fa-3x"></i></div>
+                                </div>
+                                <img class="img-fluid w-100" src="assets/img/potensi/infrastruktur.jpg" alt="Infrastruktur" />
+                            </a>
+                            <div class="portfolio-caption">
+                                <div class="portfolio-caption-heading">Infrastruktur & Fasilitas Publik</div>
+                                <div class="portfolio-caption-subheading text-muted">Akses Jalan & Sarana Desa</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-sm-6">
+                        <div class="portfolio-item">
+                            <a class="portfolio-link" data-bs-toggle="modal" href="#portfolioModal6">
+                                <div class="portfolio-hover">
+                                    <div class="portfolio-hover-content"><i class="fas fa-eye fa-3x"></i></div>
+                                </div>
+                                <img class="img-fluid w-100" src="assets/img/potensi/kb.jpg" alt="Kampung KB" />
+                            </a>
+                            <div class="portfolio-caption">
+                                <div class="portfolio-caption-heading">Pemberdayaan Kampung KB</div>
+                                <div class="portfolio-caption-subheading text-muted">Kesejahteraan & Kesehatan Keluarga</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- About-->
+        <section class="page-section" id="about">
+            <div class="container">
+                <div class="text-center">
+                    <h2 class="section-heading text-uppercase">Profil & Kondisi Geografis</h2>
+                    <h3 class="section-subheading text-muted">Mengenal lebih dekat bentang alam dan struktur kewilayahan Desa Baosan Lor.</h3>
+                </div>
+                <ul class="timeline">
+                    <li>
+                        <div class="timeline-image"><img class="rounded-circle img-fluid h-100 w-100 object-fit-cover" src="assets/img/about/gambaran-umum.jpg" alt="..." /></div>
+                        <div class="timeline-panel">
+                            <div class="timeline-heading">
+                                <h4>Gambaran Umum</h4>
+                                <h4 class="subheading">Kawasan Perbukitan yang Asri</h4>
+                            </div>
+                            <div class="timeline-body"><p class="text-muted">Desa Baosan Lor terletak di wilayah administrasi Kecamatan Ngrayun, Kabupaten Ponorogo, Jawa Timur. Wilayah ini dikenal dengan hamparan alam dataran tinggi pegunungan yang hijau, udara sejuk, serta kultur masyarakat gotong royong yang masih terjaga erat.</p></div>
+                        </div>
+                    </li>
+                    <li class="timeline-inverted">
+                        <div class="timeline-image"><img class="rounded-circle img-fluid h-100 w-100 object-fit-cover" src="assets/img/about/letak-geografis.jpg" alt="..." /></div>
+                        <div class="timeline-panel">
+                            <div class="timeline-heading">
+                                <h4>Letak & Luas Wilayah</h4>
+                                <h4 class="subheading">Topografi Pegunungan Selatan</h4>
+                            </div>
+                            <div class="timeline-body"><p class="text-muted">Dengan total luas wilayah mencapai ±25,20 km², desa ini berada di area berbukit dan bergelombang khas koridor Ponorogo bagian selatan. Karakter tanahnya sangat mendukung ekosistem vegetasi perkebunan dan pertanian tadah hujan terasering.</p></div>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="timeline-image"><img class="rounded-circle img-fluid h-100 w-100 object-fit-cover" src="assets/img/about/batas-wilayah.jpg" alt="..." /></div>
+                        <div class="timeline-panel">
+                            <div class="timeline-heading">
+                                <h4>Batas Wilayah</h4>
+                                <h4 class="subheading">Orientasi Kewilayahan Strategis</h4>
+                            </div>
+                            <div class="timeline-body"><p class="text-muted">Secara administratif dan spasial, Baosan Lor berbatasan langsung dengan kawasan hutan lindung perhutani serta beberapa desa tetangga di lingkar Kecamatan Ngrayun, menjadikannya poros perlintasan komoditas lokal yang strategis di dataran tinggi.</p></div>
+                        </div>
+                    </li>
+                    <li class="timeline-inverted">
+                        <div class="timeline-image"><img class="rounded-circle img-fluid h-100 w-100 object-fit-cover" src="assets/img/about/sosial-masyarakat.jpg" alt="..." /></div>
+                        <div class="timeline-panel">
+                            <div class="timeline-heading">
+                                <h4>Kondisi Sosial Masyarakat</h4>
+                                <h4 class="subheading">Demografi Madani</h4>
+                            </div>
+                            <div class="timeline-body"><p class="text-muted">Dihuni oleh total ±7.554 jiwa penduduk yang tersebar secara merata di 16 RW dan 62 RT. Mayoritas penduduk bermata pencaharian sebagai petani, pekebun, pengrajin anyaman, dan pelaku usaha mikro terintegrasi.</p></div>
+                        </div>
+                    </li>
+                    <li class="timeline-inverted">
+                        <div class="timeline-image">
+                            <h4>
+                                Menuju
+                                <br />
+                                Desa Mandiri
+                                <br />
+                                & Sejahtera!
+                            </h4>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </section>
+        <!-- Pemerintah Desa-->
+        <section class="page-section bg-light" id="team">
+            <div class="container">
+                <div class="text-center">
+                    <h2 class="section-heading text-uppercase">Pemerintahan Desa</h2>
+                    <h3 class="section-subheading text-muted">Aparat pemerintah desa yang berdedikasi tinggi dalam memberikan pelayanan publik yang prima dan inklusif.</h3>
+                </div>
+                <div class="row">
+                    <div class="col-lg-4">
+                        <div class="team-member">
+                            <img class="mx-auto rounded-circle object-fit-cover" src="assets/img/team/avatar-placeholder.png" alt="Kepala Desa" />
+                            <h4>Nama Kepala Desa</h4>
+                            <p class="text-muted fw-bold text-primary">Kepala Desa</p>
+                            <p class="small text-muted px-3">Memimpin penyelenggaraan pemerintahan, pembangunan, dan pembinaan kemasyarakatan desa secara akuntabel.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="team-member">
+                            <img class="mx-auto rounded-circle object-fit-cover" src="assets/img/team/avatar-placeholder.png" alt="Sekretaris Desa" />
+                            <h4>Nama Sekretaris Desa</h4>
+                            <p class="text-muted fw-bold text-primary">Sekretaris Desa</p>
+                            <p class="small text-muted px-3">Memimpin sekretariat desa dalam urusan administrasi, penyusunan regulasi, pengelolaan sirkulasi keuangan, dan pelayanan umum.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="team-member">
+                            <img class="mx-auto rounded-circle object-fit-cover" src="assets/img/team/avatar-placeholder.png" alt="Perangkat Desa" />
+                            <h4>Staf Perangkat Desa</h4>
+                            <p class="text-muted fw-bold text-primary">Unsur Pelaksana Teknis</p>
+                            <p class="small text-muted px-3">Terdiri dari jajaran Kepala Urusan (Kaur) dan Kepala Seksi (Kasi) yang siap siaga melayani segala urusan teknis warga desa.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-lg-8 mx-auto text-center"><p class="large text-muted">Pemerintah Desa Baosan Lor memegang teguh prinsip pelayanan yang ramah, efisien, bebas pungli, serta terbuka terhadap seluruh aspirasi demi kemajuan desa.</p></div>
+                </div>
+            </div>
+        </section>
+        <!-- Clients-->
+        <section class="page-section" id="contact">
+            <div class="container">
+                <div class="text-center">
+                    <h2 class="section-heading text-uppercase">Hubungi Pemerintah Desa</h2>
+                    <h3 class="section-subheading text-white-50">Sampaikan aspirasi, aduan warga, atau pertanyaan administratif langsung kepada kami.</h3>
+                </div>
+                
+                <div class="row mb-5 text-white">
+                    <div class="col-md-4 text-center mb-4 mb-md-0">
+                        <i class="fas fa-map-marked-alt fa-2x text-warning mb-3"></i>
+                        <h5>Alamat Kantor Desa</h5>
+                        <p class="text-white-50 small">Jl. Raya Ngrayun, Kantor Pemerintah Desa Baosan Lor,<br>Kecamatan Ngrayun, Kabupaten Ponorogo, Jawa Timur, Kode Pos 63464</p>
+                    </div>
+                    <div class="col-md-4 text-center mb-4 mb-md-0">
+                        <i class="fas fa-phone-alt fa-2x text-warning mb-3"></i>
+                        <h5>Kontak Resmi</h5>
+                        <p class="text-white-50 small">Telepon/WA: +62 812-3456-7890<br>Email: info@baosanlor.desa.id</p>
+                    </div>
+                    <div class="col-md-4 text-center">
+                        <i class="fas fa-clock fa-2x text-warning mb-3"></i>
+                        <h5>Jam Pelayanan</h5>
+                        <p class="text-white-50 small">Senin - Kamis: 08.00 - 14.30 WIB<br>Jumat: 08.00 - 11.00 WIB</p>
+                    </div>
+                </div>
+
+                <div class="row align-items-stretch mb-5">
+                    <div class="col-md-6 mb-4 mb-md-0">
+                        <div class="ratio ratio-4x3 h-100 rounded overflow-hidden shadow-sm" style="min-height: 300px;">
+                            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d63200.651854305885!2d111.38074453661885!3d-8.097327884284706!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e796da69c6d1639%3A0x2990621cf31757ad!2sBaosan%20Lor%2C%20Ngrayun%2C%20Ponorogo%20Regency%2C%20East%20Java!5e0!3m2!1sen!2sid!4v1781024860349!5m2!1sen!2sid" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <form id="contactForm" data-sb-form-api-token="API_TOKEN">
+                            <div class="form-group mb-3">
+                                <input class="form-control" id="name" type="text" placeholder="Nama Lengkap Anda *" data-sb-validations="required" />
+                                <div class="invalid-feedback" data-sb-feedback="name:required">Nama wajib diisi.</div>
+                            </div>
+                            <div class="form-group mb-3">
+                                <input class="form-control" id="email" type="email" placeholder="Alamat Email (Opsional)" />
+                            </div>
+                            <div class="form-group mb-3">
+                                <input class="form-control" id="phone" type="tel" placeholder="Nomor WhatsApp Aktif *" data-sb-validations="required" />
+                                <div class="invalid-feedback" data-sb-feedback="phone:required">Nomor kontak wajib disertakan.</div>
+                            </div>
+                            <div class="form-group form-group-textarea mb-md-0">
+                                <textarea class="form-control" id="message" placeholder="Tuliskan isi laporan, pertanyaan, atau aspirasi Anda secara jelas *" data-sb-validations="required" style="height: 165px;"></textarea>
+                                <div class="invalid-feedback" data-sb-feedback="message:required">Pesan aduan/aspirasi tidak boleh kosong.</div>
+                            </div>
+                            
+                            <div class="d-none" id="submitSuccessMessage">
+                                <div class="text-center text-white mb-3">
+                                    <div class="fw-bolder text-warning">Aspirasi berhasil dikirim!</div>
+                                    Terima kasih telah berkontribusi membangun desa.
+                                </div>
+                            </div>
+                            <div class="d-none" id="submitErrorMessage"><div class="text-center text-danger mb-3">Gagal mengirim pesan. Silakan coba beberapa saat lagi.</div></div>
+                            <div class="text-center mt-3">
+                                <button <button class="btn btn-primary btn-xl text-uppercase w-100" id="submitButton" type="submit">Kirim Laporan / Aspirasi</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        
+        <!-- Footer-->
+       <footer class="footer py-4 bg-light">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-4 text-lg-start text-muted small">Copyright &copy; Pemerintah Desa Baosan Lor 2026. Dibuat oleh Tim BBM UM Desa Baosan Lor. &copy; Pemerintah Desa Baosan Lor 2026.<br>Kecamatan Ngrayun, Kabupaten Ponorogo, Provinsi Jawa Timur.</div>
+                    <div class="col-lg-4 my-3 my-lg-0 text-center">
+                        <a class="btn btn-dark btn-social mx-2" href="#!" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a class="btn btn-dark btn-social mx-2" href="#!" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a class="btn btn-dark btn-social mx-2" href="#!" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                    <div class="col-lg-4 text-lg-end">
+                        <a class="link-dark text-decoration-none me-3 small" href="#!">Kebijakan Privasi</a>
+                        <a class="link-dark text-decoration-none small" href="#!">Peta Situs</a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+        <!-- Portfolio Modals-->
+        <div class="portfolio-modal modal fade" id="portfolioModal1" tabindex="-1" role="dialog" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="close-modal" data-bs-dismiss="modal"><img src="assets/img/close-icon.svg" alt="Tutup" /></div>
+                    <div class="container">
+                        <div class="row justify-content-center">
+                            <div class="col-lg-8">
+                                <div class="modal-body">
+                                    <h2 class="text-uppercase">Sektor Pertanian Mandiri</h2>
+                                    <p class="item-intro text-muted">Optimalisasi Lahan Berundak dan Ketahanan Pangan.</p>
+                                    <img class="img-fluid d-block mx-auto rounded mb-4" src="assets/img/potensi/pertanian-detail.jpg" alt="..." />
+                                    <p class="text-start">Sebagian besar wilayah dataran Desa Baosan Lor dikelola secara produktif menjadi lahan pertanian sawah terasering tadah hujan maupun irigasi pedesaan swadaya. Komoditas utama berupa padi berkualitas tinggi, diselingi tanaman sekunder seperti jagung, ketela pohon, dan umbi-umbian saat musim kemarau berganti. Pemerintah desa terus mengupayakan bantuan penyuluhan teknologi tani tepat guna demi mendongkrak kapasitas tonase panen tahunan warga.</p>
+                                    <button class="btn btn-primary btn-xl text-uppercase" data-bs-dismiss="modal" type="button">
+                                        <i class="fas fa-xmark me-1"></i> Kembali
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="portfolio-modal modal fade" id="portfolioModal2" tabindex="-1" role="dialog" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="close-modal" data-bs-dismiss="modal"><img src="assets/img/close-icon.svg" alt="Tutup" /></div>
+                    <div class="container">
+                        <div class="row justify-content-center">
+                            <div class="col-lg-8">
+                                <div class="modal-body">
+                                    <h2 class="text-uppercase">Komoditas Perkebunan Khas</h2>
+                                    <p class="item-intro text-muted">Eksplorasi Hasil Bumi Lereng Pegunungan Ngrayun.</p>
+                                    <img class="img-fluid d-block mx-auto rounded mb-4" src="assets/img/potensi/perkebunan-detail.jpg" alt="..." />
+                                    <p class="text-start">Berada di topografi dataran tinggi yang sejuk membuat Baosan Lor sangat subur bagi sektor perkebunan tanaman keras dan tanaman industri. Komoditas bernilai ekonomi tinggi seperti cengkeh, pinus (getah pinus), kapulaga, hingga budidaya tanaman porang komersial berkembang pesat di sini. Sektor ini menjadi salah satu pilar penyumbang stabilitas ekonomi terbesar bagi kepala keluarga di desa.</p>
+                                    <button class="btn btn-primary btn-xl text-uppercase" data-bs-dismiss="modal" type="button">
+                                        <i class="fas fa-xmark me-1"></i> Kembali
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="portfolio-modal modal fade" id="portfolioModal3" tabindex="-1" role="dialog" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="close-modal" data-bs-dismiss="modal"><img src="assets/img/close-icon.svg" alt="Tutup" /></div>
+                    <div class="container">
+                        <div class="row justify-content-center">
+                            <div class="col-lg-8">
+                                <div class="modal-body">
+                                    <h2 class="text-uppercase">Ekonomi Kreatif & UMKM</h2>
+                                    <p class="item-intro text-muted">Kemandirian Finansial Berbasis Produk Lokal Berdaya Saing.</p>
+                                    <img class="img-fluid d-block mx-auto rounded mb-4" src="assets/img/potensi/umkm-detail.jpg" alt="..." />
+                                    <p class="text-start">Industri skala mikro dan rumah tangga di Baosan Lor bergeliat secara dinamis. Mulai dari produksi kerajinan anyaman bambu tradisional, pengolahan makanan ringan khas (seperti keripik hasil bumi), hingga penyulingan minyak atsiri skala lokal. Melalui platform digital ini, desa berkomitmen memajukan pemasaran produk lokal agar mampu menjangkau pasar regional yang jauh lebih luas.</p>
+                                    <button class="btn btn-primary btn-xl text-uppercase" data-bs-dismiss="modal" type="button">
+                                        <i class="fas fa-xmark me-1"></i> Kembali
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.x/dist/js/bootstrap.bundle.min.js"></script>
